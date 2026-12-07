@@ -3,7 +3,7 @@
 Lancer : depuis `web/`, `npx --yes http-server . -p 5180 -c-1 -o`, puis http://localhost:5180/loisirs/nuit-blanche/ (configuration `site` de `web/.claude/launch.json`).
 
 (ancien nom : Déneigeur ; dossier et clés de sauvegarde inchangés)
-Déneige un quartier de montagne la nuit : pelle, fraise à neige et quad. Spécification : `docs/conception.md`.
+Déneige un quartier de montagne la nuit : pelle, fraise à neige et quad.
 
 État : terminé (tâches 1 à 14). Quartier enneigé, joueur à pied à la pelle, pick-up du dépôt, fraise à neige et quad à lame, nuit complète (bulletin, événements, contrats), tableau des contrats, bilan, garage, carte et sauvegarde. Three.js r186 par import map, modules ES, sans build.
 
