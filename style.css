@@ -241,3 +241,9 @@ html.ui-mini .ui-menu { top: auto; bottom: calc(100% + 6px); left: auto; right: 
 #screen .feuille p, #screen .feuille .lede, #screen .feuille .hint { color: var(--encre-doux); text-shadow: none; }
 #screen .feuille b, #screen .feuille strong { color: var(--encre); }
 #screen .feuille .total, #screen .feuille h3 { color: var(--encre); }
+
+/* ---------- 2026-12-11 : sombre, calme, élégant ---------- */
+:root{--papier:#111823;--encre:#e3e8f0;--encre-doux:#8d99ab;--alerte-encre:#e0968c;--accent:#9db7d6}
+.feuille,.buee{border-radius:16px;border:1px solid #223049}
+.ligne-bon{border-bottom-color:#223049}.ligne-bon:hover:not(:disabled),.ligne-bon.on{background:#1a2434}
+.btn{border-radius:999px}.btn.ligne{border-radius:0}

@@ -1,6 +1,6 @@
-# Nuit Blanche
+# Déneigement – Nuit Blanche
 
-Lancer : depuis `web/`, `npx --yes http-server . -p 5180 -c-1 -o`, puis http://localhost:5180/loisirs/nuit-blanche/ (configuration `site` de `web/.claude/launch.json`).
+Lancer : depuis `web/`, `npx --yes http-server . -p 5180 -c-1 -o`, puis http://localhost:5180/loisirs/deneigement-nuit-blanche/ (configuration `site` de `web/.claude/launch.json`).
 
 (ancien nom : Déneigeur ; dossier et clés de sauvegarde inchangés)
 Déneige un quartier de montagne la nuit : pelle, fraise à neige et quad.
@@ -51,7 +51,7 @@ Depuis ce dossier :
     node test/logic.mjs
     node --experimental-vm-modules test/syntax.mjs
 
-Navigateur : serveur `site` (port 5180), page `loisirs/nuit-blanche/index.html`.
+Navigateur : serveur `site` (port 5180), page `loisirs/deneigement-nuit-blanche/index.html`.
 
 ## Fiche technique
 
@@ -78,3 +78,7 @@ Résumé de ce que fait le code, tenu à jour à chaque modification : le lire s
 - **Replacer** (R, manette X ; `main.js` `reset`, `overlaps` / `freeSpot` de `solids.js`) : une fois par seconde au plus. En véhicule : arrêté, remis à plat (`tilt` à 0), cap gardé ; s'il touche un obstacle (cercles de rayon demi-largeur sur son grand axe) ou s'il est enlisé (`stuck`), déplacé à la place libre la plus proche par anneaux de 1 m jusqu'à 40 m, une place sur chaussée ou au dépôt (à plus de 2 m si enlisé) à 15 m au plus passant avant les autres (`freeSpot` ne rend la place actuelle que si elle est libre et acceptée par `ok` : enlisé sans obstacle, il est bien déplacé) ; sinon il reste où il est. À pied : sorti de tout obstacle (cercle de 0,3 m) à la place libre la plus proche.
 - **Divers** (`main.js`) : fraise et quad visibles, montables et obstacles seulement s'ils sont possédés (`vehicles` = possédés). Saleuse du quad (`quad.upgrades.spreader`) : disque de sel de 1,3 m de rayon 1,3 m derrière le quad tous les 2 m roulés (stock illimité). Verglas visible : `SnowMesh` envoie une texture RG par morceau (r = hauteur, g = `ice`) ; une cellule verglacée sous moins de `ICE_THIN` (2 cm, `SnowField.js`) se dessine en glace gris-bleu (0,24 / 0,33 / 0,46) brillante (rugosité 0,06), 8 mm au-dessus du sol ; le sel (`markCell`) la fait disparaître. Le même seuil `ICE_THIN` décide si le verglas agit : glissade à pied (`walker.onIce`) et adhérence `ice` des roues (`wheelSurface`, pick-up et quad) ; enfoui sous plus de 2 cm de neige, il n'agit pas. La pelle de base prend la neige posée dessus mais laisse la glace (visible une fois sous 2 cm) ; la lame acier l'arrache, le sel la fond.
 - **Manette** : croix gauche / droite = KeyQ / KeyE (A / E en AZERTY : goulotte, lame du quad) ; A = Espace (turbine de la fraise, en plus du frein à main `inp.hand`) ; clic du stick droit = J (jerrican).
+
+
+## Interface (2026-12-11)
+Thème sombre et calme (bloc daté à la fin de la feuille de style).
